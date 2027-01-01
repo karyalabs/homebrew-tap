@@ -2,8 +2,8 @@
 # scripts/homebrew-cask fills in the version and the DMG's SHA-256 from a release's
 # SHA256SUMS; the release workflow opens the bump pull request on the tap.
 cask "matty" do
-  version "1.7.0"
-  sha256 "a81478d71162258a6cf6ca84e35993e34b537cb4e1fc7b43c2b51fc92c7a50ec"
+  version "1.8.0"
+  sha256 "3363fa0eab9f106ecab430bd41a043ef39ba6d74f57995c9eb379c50a09a6c2c"
 
   url "https://github.com/karyalabs/matty/releases/download/v#{version}/Matty-#{version}.dmg"
   name "Matty"
